@@ -1,0 +1,2 @@
+# GEMINI.md
+READ ./AGENTS.md
