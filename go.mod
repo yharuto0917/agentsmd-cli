@@ -1,4 +1,4 @@
-module github.com/yharuto0917/agentsmd-cli
+module github.com/yharuto0917/agentdocs-cli
 
 go 1.26.3
 

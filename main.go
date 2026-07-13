@@ -21,7 +21,7 @@ THE SOFTWARE.
 */
 package main
 
-import "github.com/yharuto0917/agentsmd-cli/cmd"
+import "github.com/yharuto0917/agentdocs-cli/cmd"
 
 func main() {
 	cmd.Execute()
